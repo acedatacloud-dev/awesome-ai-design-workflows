@@ -137,6 +137,7 @@ Every item here is scriptable, which means it can be a gate rather than a good i
 
 - [The Shape of AI](https://www.shapeof.ai/) - Pattern library for AI interfaces, organized by the job the pattern does.
 - [AI UX Patterns](https://www.aiuxpatterns.com/) - Pattern exploration with a worked example showing how several patterns compose into one flow.
+- [AX Patterns](https://axpatterns.design) - 50 patterns for AI chats and agents, grouped by the 7 questions people ask, each with a live demo and when not to use it.
 - [People + AI Guidebook](https://pair.withgoogle.com/guidebook/) - Google's chapters on mental models, explainability, feedback, and errors, with worksheets.
 - [HAX Toolkit](https://www.microsoft.com/en-us/haxtoolkit/) - Microsoft's human-AI interaction guidelines plus a design library and a workbook per guideline.
 - [IBM Design for AI](https://www.ibm.com/design/ai/) - Foundational principles and ethics-focused practices for AI products.
